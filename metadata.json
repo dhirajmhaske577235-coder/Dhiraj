@@ -1,0 +1,7 @@
+{
+  "name": "PharmaNotes AI",
+  "description": "An AI-powered notes generator for B.Pharmacy students, specifically tailored for the RGUHS university pattern with exam-oriented models, diagrams, and Hinglish explanations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
